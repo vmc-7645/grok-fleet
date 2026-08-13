@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="140" viewBox="0 0 760 140" fill="none">
+  <rect width="760" height="140" rx="12" fill="#141414"/>
+  <text x="28" y="42" fill="#F4F1EA" font-family="ui-sans-serif, system-ui" font-size="14">~/.grok/active_sessions.json</text>
+  <text x="28" y="64" fill="#A3A3A3" font-family="ui-sans-serif, system-ui" font-size="12">live roster (pid · cwd · session id)</text>
+  <text x="28" y="96" fill="#F4F1EA" font-family="ui-sans-serif, system-ui" font-size="14">~/.grok/sessions/*/summary.json</text>
+  <text x="28" y="118" fill="#A3A3A3" font-family="ui-sans-serif, system-ui" font-size="12">titles · branch · tokens — never the transcript</text>
+  <text x="430" y="64" fill="#F4F1EA" font-family="ui-sans-serif, system-ui" font-size="14">Raycast → Ghostty tab</text>
+  <text x="430" y="86" fill="#A3A3A3" font-family="ui-sans-serif, system-ui" font-size="12">grok --resume · --worktree · /review</text>
+</svg>

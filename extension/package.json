@@ -1,0 +1,210 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "grok-fleet",
+  "title": "Grok Fleet",
+  "description": "See and resume your Grok Build agents, and review PRs — from Raycast.",
+  "icon": "icon.png",
+  "author": "vmc-7645",
+  "license": "MIT",
+  "preferences": [
+    {
+      "name": "terminalApp",
+      "type": "dropdown",
+      "title": "Terminal",
+      "description": "Where agents open. Focus Tab / Nudge / Close Tab need Ghostty (per-tab accessibility); other terminals still get Resume/Fork/Review/Spawn/etc.",
+      "default": "ghostty",
+      "required": false,
+      "data": [
+        {
+          "title": "Ghostty",
+          "value": "ghostty"
+        },
+        {
+          "title": "iTerm2",
+          "value": "iterm"
+        },
+        {
+          "title": "Apple Terminal",
+          "value": "terminal"
+        }
+      ]
+    },
+    {
+      "name": "primaryClick",
+      "type": "dropdown",
+      "title": "Agent primary action",
+      "description": "What Enter does on a live agent in the Agents list.",
+      "default": "focus",
+      "required": false,
+      "data": [
+        {
+          "title": "Focus Tab",
+          "value": "focus"
+        },
+        {
+          "title": "Resume in New Tab",
+          "value": "resume"
+        }
+      ]
+    },
+    {
+      "name": "editorCommand",
+      "type": "textfield",
+      "title": "Editor command",
+      "description": "CLI command to open a folder in your editor (e.g. code, cursor). Must be on PATH.",
+      "default": "code",
+      "required": false
+    },
+    {
+      "name": "reposRoot",
+      "type": "textfield",
+      "title": "Repos directory",
+      "description": "Override where repos are discovered. Blank = ~/.config/grok-fleet/repos.env, then claude-fleet's config, then ~/Repos.",
+      "default": "",
+      "required": false
+    },
+    {
+      "name": "quickReplies",
+      "type": "textfield",
+      "title": "Quick replies",
+      "description": "Comma-separated canned follow-ups for the Quick Reply action on a live agent (Ghostty only).",
+      "default": "Continue, Run the tests, Looks good — commit",
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "agents",
+      "title": "Agents",
+      "subtitle": "Grok Fleet",
+      "description": "See active and recent Grok agents; resume, fork, or jump to them.",
+      "mode": "view",
+      "icon": "cmd/agents.svg"
+    },
+    {
+      "name": "next-agent",
+      "title": "Next Waiting Agent",
+      "subtitle": "Grok Fleet",
+      "description": "Focus the agent that's been waiting on you longest. Assign a hotkey; off by default.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "icon": "cmd/next-agent.svg"
+    },
+    {
+      "name": "my-prs",
+      "title": "My PRs",
+      "subtitle": "Grok Fleet",
+      "description": "Your open PRs across repos; review any of them in Grok.",
+      "mode": "view",
+      "icon": "cmd/my-prs.svg"
+    },
+    {
+      "name": "review-requests",
+      "title": "PRs to Review",
+      "subtitle": "Grok Fleet",
+      "description": "Open PRs awaiting your review; hand any to grok /review.",
+      "mode": "view",
+      "icon": "cmd/review-requests.svg"
+    },
+    {
+      "name": "spawn",
+      "title": "Spawn Agent",
+      "subtitle": "Grok Fleet",
+      "description": "Spawn a Grok agent in a fresh worktree from a task.",
+      "mode": "view",
+      "icon": "cmd/spawn.svg"
+    },
+    {
+      "name": "review-pr",
+      "title": "Review PR",
+      "subtitle": "Grok Fleet",
+      "description": "Open Grok to review a PR in a chosen repo.",
+      "mode": "view",
+      "icon": "cmd/review-pr.svg"
+    },
+    {
+      "name": "my-issues",
+      "title": "My Issues",
+      "subtitle": "Grok Fleet",
+      "description": "Your open issues across repos; start an agent on one.",
+      "mode": "view",
+      "icon": "cmd/my-issues.svg"
+    },
+    {
+      "name": "worktrees",
+      "title": "Worktrees",
+      "subtitle": "Grok Fleet",
+      "description": "List git worktrees across your repos; open, resume, or remove.",
+      "mode": "view",
+      "icon": "cmd/worktrees.svg"
+    },
+    {
+      "name": "mcp",
+      "title": "MCP Servers",
+      "subtitle": "Grok Fleet",
+      "description": "List MCP servers + auth status; re-authenticate.",
+      "mode": "view",
+      "icon": "cmd/mcp.svg"
+    },
+    {
+      "name": "skills",
+      "title": "Skills",
+      "subtitle": "Grok Fleet",
+      "description": "Manage your custom slash-command skills.",
+      "mode": "view",
+      "icon": "cmd/skills.svg"
+    },
+    {
+      "name": "usage",
+      "title": "Usage",
+      "subtitle": "Grok Fleet",
+      "description": "Tokens per session from Grok signals.",
+      "mode": "view",
+      "icon": "cmd/usage.svg"
+    },
+    {
+      "name": "grok-config",
+      "title": "Grok Config",
+      "subtitle": "Grok Fleet",
+      "description": "Edit config.toml / AGENTS.md, view hooks/plugins, set model, doctor, version.",
+      "mode": "view",
+      "icon": "cmd/grok-config.svg"
+    },
+    {
+      "name": "new-session",
+      "title": "New Session",
+      "subtitle": "Grok Fleet",
+      "description": "Start a fresh Grok session in a repo (no worktree).",
+      "mode": "view",
+      "icon": "cmd/new-session.svg"
+    },
+    {
+      "name": "fleet-menu-bar",
+      "title": "Fleet",
+      "subtitle": "Grok Fleet",
+      "description": "Menu-bar indicator of Grok agents needing you.",
+      "mode": "menu-bar",
+      "interval": "1m"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.80.0",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.10",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.4",
+    "vitest": "^4.1.10"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint",
+    "fix-lint": "ray lint --fix",
+    "test": "vitest run"
+  }
+}
