@@ -3,7 +3,7 @@
   "name": "grok-fleet",
   "title": "Grok Fleet",
   "description": "See and resume your Grok Build agents, and review PRs — from Raycast.",
-  "icon": "icon.png",
+  "icon": "fleet-icon.png",
   "author": "vmc-7645",
   "license": "MIT",
   "preferences": [
@@ -79,7 +79,7 @@
       "subtitle": "Grok Fleet",
       "description": "See active and recent Grok agents; resume, fork, or jump to them.",
       "mode": "view",
-      "icon": "cmd/agents.svg"
+      "icon": "fleet-commands/agents.svg"
     },
     {
       "name": "next-agent",
@@ -88,7 +88,7 @@
       "description": "Focus the agent that's been waiting on you longest. Assign a hotkey; off by default.",
       "mode": "no-view",
       "disabledByDefault": true,
-      "icon": "cmd/next-agent.svg"
+      "icon": "fleet-commands/next-agent.svg"
     },
     {
       "name": "my-prs",
@@ -96,7 +96,7 @@
       "subtitle": "Grok Fleet",
       "description": "Your open PRs across repos; review any of them in Grok.",
       "mode": "view",
-      "icon": "cmd/my-prs.svg"
+      "icon": "fleet-commands/my-prs.svg"
     },
     {
       "name": "review-requests",
@@ -104,7 +104,7 @@
       "subtitle": "Grok Fleet",
       "description": "Open PRs awaiting your review; hand any to grok /review.",
       "mode": "view",
-      "icon": "cmd/review-requests.svg"
+      "icon": "fleet-commands/review-requests.svg"
     },
     {
       "name": "spawn",
@@ -112,7 +112,7 @@
       "subtitle": "Grok Fleet",
       "description": "Spawn a Grok agent in a fresh worktree from a task.",
       "mode": "view",
-      "icon": "cmd/spawn.svg"
+      "icon": "fleet-commands/spawn.svg"
     },
     {
       "name": "review-pr",
@@ -120,7 +120,7 @@
       "subtitle": "Grok Fleet",
       "description": "Open Grok to review a PR in a chosen repo.",
       "mode": "view",
-      "icon": "cmd/review-pr.svg"
+      "icon": "fleet-commands/review-pr.svg"
     },
     {
       "name": "my-issues",
@@ -128,7 +128,7 @@
       "subtitle": "Grok Fleet",
       "description": "Your open issues across repos; start an agent on one.",
       "mode": "view",
-      "icon": "cmd/my-issues.svg"
+      "icon": "fleet-commands/my-issues.svg"
     },
     {
       "name": "worktrees",
@@ -136,7 +136,7 @@
       "subtitle": "Grok Fleet",
       "description": "List git worktrees across your repos; open, resume, or remove.",
       "mode": "view",
-      "icon": "cmd/worktrees.svg"
+      "icon": "fleet-commands/worktrees.svg"
     },
     {
       "name": "mcp",
@@ -144,7 +144,7 @@
       "subtitle": "Grok Fleet",
       "description": "List MCP servers + auth status; re-authenticate.",
       "mode": "view",
-      "icon": "cmd/mcp.svg"
+      "icon": "fleet-commands/mcp.svg"
     },
     {
       "name": "skills",
@@ -152,7 +152,7 @@
       "subtitle": "Grok Fleet",
       "description": "Manage your custom slash-command skills.",
       "mode": "view",
-      "icon": "cmd/skills.svg"
+      "icon": "fleet-commands/skills.svg"
     },
     {
       "name": "usage",
@@ -160,7 +160,7 @@
       "subtitle": "Grok Fleet",
       "description": "Tokens per session from Grok signals.",
       "mode": "view",
-      "icon": "cmd/usage.svg"
+      "icon": "fleet-commands/usage.svg"
     },
     {
       "name": "grok-config",
@@ -168,7 +168,7 @@
       "subtitle": "Grok Fleet",
       "description": "Edit config.toml / AGENTS.md, view hooks/plugins, set model, doctor, version.",
       "mode": "view",
-      "icon": "cmd/grok-config.svg"
+      "icon": "fleet-commands/grok-config.svg"
     },
     {
       "name": "new-session",
@@ -176,7 +176,7 @@
       "subtitle": "Grok Fleet",
       "description": "Start a fresh Grok session in a repo (no worktree).",
       "mode": "view",
-      "icon": "cmd/new-session.svg"
+      "icon": "fleet-commands/new-session.svg"
     },
     {
       "name": "fleet-menu-bar",
